@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio architecture
+- Keep shared portfolio sections separate from content routes and project entries in a browser-safe data module so future projects can be added without duplicating layouts.
+- Store contact submissions in a private-read, public-insert inbox with validation; email delivery must never be reported until a sending domain and delivery service are configured.
+- Use the existing design controls and semantic global CSS tokens for both themes so appearance stays consistent across pages.

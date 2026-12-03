@@ -1,0 +1,23 @@
+import spendwise from '@/assets/spendwise.asset.json';
+import skillbridge from '@/assets/skillbridge.asset.json';
+
+export const identity = {
+  name: 'Gertrude Eiban',
+  email: 'eibangertrude@gmail.com',
+  role: 'ICT Technician | Aspiring Full-Stack Software Engineer',
+};
+export const projects = [
+  { name: 'SpendWise', subtitle: 'Personal Budget Tracker', description: 'A web-based budgeting application that helps users manage expenses, track spending, and organize their finances.', tags: ['HTML', 'CSS', 'JavaScript'], image: spendwise.url, demo: 'https://pennypilotbudget-tracker.netlify.app/', category: 'Web development' },
+  { name: 'SkillBridge', subtitle: 'Credential Compass', description: 'A digital platform concept connecting credential recognition with legal and financial access to help people navigate opportunities.', tags: ['Credential recognition', 'Digital access'], image: skillbridge.url, demo: 'https://skillbridge-credential-compass.lovable.app', category: 'Digital solutions' },
+  { name: 'PostgreSQL', subtitle: 'Backup, Recovery & Replication', description: 'A practical database learning project exploring PostgreSQL administration, backup, recovery, and replication concepts.', tags: ['PostgreSQL', 'Database administration'], image: null, demo: null, category: 'Databases' },
+];
+export const skillGroups = [
+  { title: 'Programming & Web', icon: 'code', skills: ['HTML', 'CSS', 'JavaScript', 'Python', 'SQL'] },
+  { title: 'Databases', icon: 'database', skills: ['MySQL', 'PostgreSQL', 'MongoDB'] },
+  { title: 'ICT & Technical Support', icon: 'monitor', skills: ['Computer troubleshooting', 'Software installation & configuration', 'Operating system support', 'Hardware maintenance', 'Networking fundamentals', 'Data entry & management', 'Computer systems support'] },
+  { title: 'Tools & Technologies', icon: 'terminal', skills: ['Git & GitHub', 'Visual Studio Code', 'MySQL Workbench', 'MongoDB Compass', 'Docker', 'Microsoft Office Suite'] },
+];
+
+export function portfolioHead(title: string, description: string) {
+  return { meta: [{ title: `${title} | Gertrude Eiban` }, { name: 'description', content: description }, { property: 'og:title', content: `${title} | Gertrude Eiban` }, { property: 'og:description', content: description }, { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' }] };
+}
