@@ -39,6 +39,14 @@ export const education = [
     icon: 'graduation',
   },
   {
+    eyebrow: 'PRIMARY EDUCATION',
+    qualification: 'Kenya Certificate of Primary Education (KCPE)',
+    school: 'Kanamkemer Primary School',
+    year: '2016',
+    description: 'Primary schooling that started the learning journey.',
+    icon: 'graduation',
+  },
+  {
     eyebrow: 'ONGOING LEARNING',
     qualification: 'Software Engineering Program',
     school: 'Power Learn Project (PLP)',

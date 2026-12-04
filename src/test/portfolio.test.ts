@@ -12,6 +12,11 @@ describe('Portfolio rules', () => {
     expect(kcse?.school).toBe("St Stephen's High School");
     expect(kcse?.year).toBe('2021');
   });
+  it('names the primary school and its year on the Education page', () => {
+    const kcpe = education.find(e => e.qualification.includes('KCPE'));
+    expect(kcpe?.school).toBe('Kanamkemer Primary School');
+    expect(kcpe?.year).toBe('2016');
+  });
   it('links the GitHub button to Gertrude\'s profile', () => { expect(identity.github).toBe('https://github.com/eibangertrude-dotcom'); });
   it('shows the phone number from Gertrude\'s CV on the contact page', () => { expect(identity.phone).toBe('0743838904'); expect(identity.phoneHref).toBe('tel:+254743838904'); });
   it('links SpendWise to the supplied live demo', () => { expect(projects.find(p => p.name === 'SpendWise')?.demo).toBe('https://pennypilotbudget-tracker.netlify.app/'); });
