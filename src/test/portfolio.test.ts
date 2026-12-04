@@ -1,7 +1,17 @@
 import { describe, expect, it } from 'vitest';
-import { identity, projects, skillGroups } from '@/lib/portfolio';
+import { education, identity, projects, skillGroups } from '@/lib/portfolio';
 import { contactSchema } from '@/lib/contact-schema';
 describe('Portfolio rules', () => {
+  it('names the diploma college and its year on the Education page', () => {
+    const diploma = education.find(e => e.qualification.includes('Diploma'));
+    expect(diploma?.school).toBe('Lodwar Technical and Vocational College');
+    expect(diploma?.year).toBe('2025');
+  });
+  it('names the secondary school and its year on the Education page', () => {
+    const kcse = education.find(e => e.qualification.includes('KCSE'));
+    expect(kcse?.school).toBe("St Stephen's High School");
+    expect(kcse?.year).toBe('2021');
+  });
   it('links the GitHub button to Gertrude\'s profile', () => { expect(identity.github).toBe('https://github.com/eibangertrude-dotcom'); });
   it('shows the phone number from Gertrude\'s CV on the contact page', () => { expect(identity.phone).toBe('0743838904'); expect(identity.phoneHref).toBe('tel:+254743838904'); });
   it('links SpendWise to the supplied live demo', () => { expect(projects.find(p => p.name === 'SpendWise')?.demo).toBe('https://pennypilotbudget-tracker.netlify.app/'); });

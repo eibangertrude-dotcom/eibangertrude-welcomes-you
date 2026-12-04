@@ -4,7 +4,7 @@ import { ArrowDown, ArrowRight, ArrowUpRight, Check, Code2, Database, ExternalLi
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
-import { identity, projects, skillGroups } from '@/lib/portfolio';
+import { education, identity, projects, skillGroups } from '@/lib/portfolio';
 import { contactSchema } from '@/lib/contact-schema';
 import { supabase } from '@/integrations/supabase/client';
 import workspace from '@/assets/workspace.asset.json';
@@ -35,7 +35,7 @@ export function ExperienceSection() {
   return <section className="section section-tinted"><div className="container"><SectionTitle eyebrow="HANDS-ON EXPERIENCE" title="Technology in a real-world setting." /><div className="timeline"><div className="timeline-label"><span className="eyebrow">ICT ATTACHMENT</span><p>Practical workplace experience</p></div><article className="timeline-content"><span className="timeline-dot" /><h3>Lodwar County Referral Hospital</h3><p className="timeline-role">ICT Attachment</p><p>A practical introduction to supporting information management and daily operations in a healthcare environment.</p><ul>{['Data entry and information management', 'Filing and record organization', 'Computer-based administrative tasks', 'Teamwork and professional communication', 'Supporting daily office operations'].map(item => <li key={item}><Check size={15} />{item}</li>)}</ul></article></div></div></section>;
 }
 export function EducationSection() {
-  return <section className="section"><div className="container"><SectionTitle eyebrow="EDUCATION & DEVELOPMENT" title="Learning is part of the journey." text="Building a strong foundation while exploring what comes next." /><div className="education-grid"><article className="education-item"><GraduationCap /><span className="eyebrow">ACADEMIC BACKGROUND</span><h3>Diploma in Information Communication Technology</h3><p>An academic foundation in ICT, computer systems, and the practical application of technology.</p></article><article className="education-item"><Code2 /><span className="eyebrow">ONGOING LEARNING</span><h3>Power Learn Project (PLP)</h3><p>Software Engineering Program — ongoing learning and practical development through coding and projects.</p></article></div><div className="future-learning"><span><GraduationCap size={18} /> Certifications, training & achievements</span><p>More milestones to come as my learning journey continues.</p></div></div></section>;
+  return <section className="section"><div className="container"><SectionTitle eyebrow="EDUCATION & DEVELOPMENT" title="Learning is part of the journey." text="Building a strong foundation while exploring what comes next." /><div className="education-grid">{education.map(item => <article className="education-item" key={item.qualification}>{item.icon === 'code' ? <Code2 /> : <GraduationCap />}<span className="eyebrow">{item.eyebrow}</span><h3>{item.qualification}</h3><div className="education-meta"><span className="education-school">{item.school}</span><span className="education-year">{item.year}</span></div><p>{item.description}</p></article>)}</div><div className="future-learning"><span><GraduationCap size={18} /> Certifications, training & achievements</span><p>More milestones to come as my learning journey continues.</p></div></div></section>;
 }
 export function ContactSection() {
   const [status, setStatus] = useState<{ type: 'success' | 'error'; text: string } | null>(null);

@@ -21,6 +21,33 @@ export const skillGroups = [
   { title: 'Tools & Technologies', icon: 'terminal', skills: ['Git & GitHub', 'Visual Studio Code', 'MySQL Workbench', 'MongoDB Compass', 'Docker', 'Microsoft Office Suite'] },
 ];
 
+export const education = [
+  {
+    eyebrow: 'ACADEMIC BACKGROUND',
+    qualification: 'Diploma in Information Communication Technology (ICT)',
+    school: 'Lodwar Technical and Vocational College',
+    year: '2025',
+    description: 'An academic foundation in ICT, computer systems, and the practical application of technology.',
+    icon: 'graduation',
+  },
+  {
+    eyebrow: 'SECONDARY EDUCATION',
+    qualification: 'Kenya Certificate of Secondary Education (KCSE)',
+    school: "St Stephen's High School",
+    year: '2021',
+    description: 'Secondary schooling that built the discipline and curiosity behind the move into technology.',
+    icon: 'graduation',
+  },
+  {
+    eyebrow: 'ONGOING LEARNING',
+    qualification: 'Software Engineering Program',
+    school: 'Power Learn Project (PLP)',
+    year: 'Ongoing',
+    description: 'Ongoing learning and practical development through coding, projects, and continuous practice.',
+    icon: 'code',
+  },
+];
+
 export function portfolioHead(title: string, description: string) {
   return { meta: [{ title: `${title} | Gertrude Eiban` }, { name: 'description', content: description }, { property: 'og:title', content: `${title} | Gertrude Eiban` }, { property: 'og:description', content: description }, { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' }] };
 }
