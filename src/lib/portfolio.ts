@@ -6,6 +6,8 @@ export const identity = {
   email: 'eibangertrude@gmail.com',
   role: 'ICT Technician | Aspiring Full-Stack Software Engineer',
   github: 'https://github.com/eibangertrude-dotcom',
+  phone: '0743838904',
+  phoneHref: 'tel:+254743838904',
 };
 export const projects = [
   { name: 'SpendWise', subtitle: 'Personal Budget Tracker', description: 'A web-based budgeting application that helps users manage expenses, track spending, and organize their finances.', tags: ['HTML', 'CSS', 'JavaScript'], image: spendwise.url, demo: 'https://pennypilotbudget-tracker.netlify.app/', category: 'Web development' },
