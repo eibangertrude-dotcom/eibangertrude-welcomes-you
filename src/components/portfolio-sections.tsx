@@ -11,7 +11,7 @@ import workspace from '@/assets/workspace.asset.json';
 import portrait from '@/assets/portrait.asset.json';
 
 export function SocialLinks() {
-  return <div className="social-links"><Button variant="ghost" size="icon" disabled title="GitHub profile coming soon" aria-label="GitHub profile coming soon"><Github /></Button><Button variant="ghost" size="icon" disabled title="LinkedIn profile coming soon" aria-label="LinkedIn profile coming soon"><Linkedin /></Button><Button variant="ghost" size="icon" asChild><a href={`mailto:${identity.email}`} aria-label="Email Gertrude" title="Email Gertrude"><Mail /></a></Button></div>;
+  return <div className="social-links"><Button variant="ghost" size="icon" asChild><a href={identity.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub profile"><Github /></a></Button><Button variant="ghost" size="icon" disabled title="LinkedIn profile coming soon" aria-label="LinkedIn profile coming soon"><Linkedin /></Button><Button variant="ghost" size="icon" asChild><a href={`mailto:${identity.email}`} aria-label="Email Gertrude" title="Email Gertrude"><Mail /></a></Button></div>;
 }
 export function SectionTitle({ eyebrow, title, text }: { eyebrow: string; title: string; text?: string }) {
   return <div className="section-heading"><span className="eyebrow">{eyebrow}</span><h2>{title}</h2>{text && <p>{text}</p>}</div>;

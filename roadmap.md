@@ -6,4 +6,5 @@
 - [x] Verify navigation, form feedback, mobile layout, and tests.
 - [ ] Enable contact email delivery — waiting for a verified sending domain.
 - [x] Add downloadable CV — Gertrude’s PDF now downloads from the Download CV button.
-- [ ] Activate social and repository links — waiting for user URLs.
+- [x] Activate GitHub link — hero, contact and footer buttons open https://github.com/eibangertrude-dotcom.
+- [ ] Activate LinkedIn and project repository links — waiting for user URLs.

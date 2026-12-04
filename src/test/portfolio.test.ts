@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { projects, skillGroups } from '@/lib/portfolio';
+import { identity, projects, skillGroups } from '@/lib/portfolio';
 import { contactSchema } from '@/lib/contact-schema';
 describe('Portfolio rules', () => {
+  it('links the GitHub button to Gertrude\'s profile', () => { expect(identity.github).toBe('https://github.com/eibangertrude-dotcom'); });
   it('links SpendWise to the supplied live demo', () => { expect(projects.find(p => p.name === 'SpendWise')?.demo).toBe('https://pennypilotbudget-tracker.netlify.app/'); });
   it('links SkillBridge to the supplied live demo', () => { expect(projects.find(p => p.name === 'SkillBridge')?.demo).toBe('https://skillbridge-credential-compass.lovable.app'); });
   it('does not invent proficiency percentages', () => { expect(skillGroups.flatMap(g => g.skills).some(skill => /\d+%/.test(skill))).toBe(false); });
