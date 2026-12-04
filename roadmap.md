@@ -5,5 +5,5 @@
 - [x] Add supplied photo.
 - [x] Verify navigation, form feedback, mobile layout, and tests.
 - [ ] Enable contact email delivery — waiting for a verified sending domain.
-- [ ] Add downloadable CV — waiting for user upload.
+- [x] Add downloadable CV — Gertrude’s PDF now downloads from the Download CV button.
 - [ ] Activate social and repository links — waiting for user URLs.
